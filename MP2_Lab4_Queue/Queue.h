@@ -72,6 +72,6 @@ public:
 		arr[tail] = el;
 		size++;
 	}
-	int getSize() { return size; }
+	int getSize() const noexcept { return size; }
 
 };

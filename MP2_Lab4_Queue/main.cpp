@@ -25,7 +25,7 @@ int main() {
 		return 1;
 	}
 	for (int i = 0; i < n; i++) {
-		double r = (double)rand() / RAND_MAX;
+		double r = (double)rand() / (RAND_MAX + 1.0);
 		if (r < p) { 
 			if (!queue.isFull()) {
 				queue.push(3);
